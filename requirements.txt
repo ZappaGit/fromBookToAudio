@@ -2,7 +2,7 @@
 # torch is installed separately with the CPU index (see README.md):
 #   pip install torch --index-url https://download.pytorch.org/whl/cpu
 kokoro==0.9.4
-rapidocr==3.10.0
+rapidocr==3.10.1
 onnxruntime==1.32.0
 soundfile==0.14.0
 pillow==13.0.0
